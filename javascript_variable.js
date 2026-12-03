@@ -4,7 +4,7 @@
 
 // --- PART ONE: CREATING VARIABLES (const vs let) ---
 //'const' is a locked box (cannot be reassigned or changed)
-const studentName = "Kosi"; //string
+const studentName = "jotham"; //string
 const birthYear = 1990; //number
 
 //'let' is an open box (can be reassigned or changed)
@@ -50,7 +50,7 @@ console.log("Is Student: " + isStudent);
 // ==================================================================
 
 //EXERCISE 1: Fix the 3 bugs below (Uncomment the lines and fix the errors so that the code runs without errors)
-const firstname= "kosi";
+const firstname= "jotham";
 let homeTown = "Enugu";
  let highestScore = 100;
   highestScore = 200;
