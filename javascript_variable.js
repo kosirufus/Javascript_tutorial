@@ -1,67 +1,76 @@
-//=================================================================
-// LESSON ONE: JAVASCRIPT VARIABLES
-//=================================================================
+// ==========================================
+// LESSON 2: OPERATORS & TEMPLATE LITERALS
+// ==========================================
 
-// --- PART ONE: CREATING VARIABLES (const vs let) ---
-//'const' is a locked box (cannot be reassigned or changed)
-const studentName = "Kosi"; //string
-const birthYear = 1990; //number
+// --- PART 1: MATH & SHORTHAND OPERATORS ---
+let itemPrice = 2500;
+let quantity = 3;
 
-//'let' is an open box (can be reassigned or changed)
-let studentAge = 33;
-let studentHeight = 5.9; //float
+let subtotal = itemPrice * quantity; // Multiplication (*)
+let deliveryFee = 1000;
+let total = subtotal + deliveryFee; // Addition (+)
 
-//to view something to the console, use the console.log() function
-console.log("---- PART ONE: CREATING VARIABLES (const vs let) ---");
-console.log("Student Name: " + studentName);
-console.log("Birth Year: " + birthYear);
-console.log("Student Age: " + studentAge);
-console.log("Student Height: " + studentHeight);
+console.log("--- PART 1: Math ---");
+console.log("Subtotal:", subtotal);
+console.log("Total with delivery:", total);
 
-//-- PART TWO: REASSIGNING VARIABLES (let only) ---
-// Notice we do NOT write 'let' again when reassigning a variable. We only use 'let' when we first create the variable.
-studentAge = 34;
-studentHeight = studentHeight + 0.1; //add 0.1 to the current height
+// Shorthand updates
+let points = 10;
+points += 5; // Same as: points = points + 5 (Now 15)
+points -= 3; // Same as: points = points - 3 (Now 12)
+points++; // Adds 1 (Now 13)
 
-console.log("\n--- PART TWO: UPDATE VARIABLES (let only) ---");
-console.log("Student Age: " + studentAge);
-console.log("Student Height: " + studentHeight);
+console.log("Updated Points:", points);
 
-//--- PART 3: WHAT HAPPENS WHEN YOU BREAK THE 'const' RULE? ---
-//TUTOR DEMO: Uncomment the following line of code to see what happens when you try to reassign a 'const' variable.
-// studentName = "Kosi A."; //this will throw an error because 'studentName' is a 'const' variable and cannot be reassigned.
-
-//--- PART 4: BASIC DATA TYPES ---
-const greeting = "Hello, Hudson!"; //string (Text - needs to be in quotes)
-const birthMonth = 6; //number (Integer - whole number)
-const itemPrice = 19.99; //float (Decimal number)
-const isStudent = true; //boolean (True or False)
-
-console.log("\n--- PART 4: BASIC DATA TYPES ---");
-console.log("Greeting: " + greeting);
-console.log("Birth Month: " + birthMonth);
-console.log("Item Price: " + itemPrice);
-console.log("Is Student: " + isStudent);
+// Remainder / Modulo (%)
+console.log("10 divided by 3 remainder:", 10 % 3); // 1
+console.log("8 divided by 2 remainder:", 8 % 2); // 0 (Even number!)
 
 
+// --- PART 2: TEMPLATE LITERALS (MODERN STRINGS) ---
+const customerName = "Zainab";
+const foodItem = "Shawarma";
 
-// ==================================================================
+// Notice the backticks (` `) instead of quotes (" ")
+const receiptMessage = `Hello ${customerName}, your ${quantity}x ${foodItem} comes to ₦${total}.`;
+
+console.log("\n--- PART 2: Template Literals ---");
+console.log(receiptMessage);
+
+
+// --- PART 3: COMPARISON OPERATORS (TRUE / FALSE) ---
+const accountBalance = 5000;
+const shoePrice = 5000;
+
+console.log("\n--- PART 3: Comparisons ---");
+console.log("Can afford shoes?", accountBalance >= shoePrice); // true
+console.log("Exact match?", accountBalance === shoePrice); // true
+console.log("Number vs String:", 5000 === "5000"); // false (Strict check!)
+console.log("Are they different?", 10 !== 5); // true
+
+
+// ==========================================
 // YOUR TURN: PRACTICE EXERCISES
-// ==================================================================
+// ==========================================
 
-//EXERCISE 1: Fix the 3 bugs below (Uncomment the lines and fix the errors so that the code runs without errors)
-// const first name = "kosi";
-// let homeTown = Enugu;
-// const highestScore = 100;
-// highestScore = 200;
+// EXERCISE 1: Predict the Output (Write your guess in a comment before running!)
+// TODO 1: Uncomment the lines below and check if your whiteboard predictions were right.
+// console.log(15 % 4);
+// console.log(20 === "20");
+// console.log(100 <= 100);
 
-// EXERCISE 2: Ride-Hailing Trip
-// TODO 1: Create a variable called 'pickupLocation' and assign it a string value of your choice (e.g., "Downtown").
-// TODO 2: Create a variable called 'dropoffLocation' and assign it a string value of your choice (e.g., "Airport").
-// TODO 3: Create a variable called 'tripDistance' and assign it a number value of your choice (e.g., 12.5).
-// TODO 4: Create a variable called 'tripCost' and assign it a number value of your choice (e.g., 25.75).
-// TODO 5: Create a variable called 'isTripCompleted' and assign it a boolean value of your choice (true or false).
-// TODO 6: Create a changeable variable called 'currentLocation' and assign it a string value of your choice (e.g., "Downtown").
 
-// EXERCISE 3: Update the trip
-// TODO 1: Update the 'currentLocation' variable to a new string value of your choice (e.g., "Airport").
+// EXERCISE 2: Airtime & Data Purchase Calculator
+// TODO 2: Create a 'const' variable 'userName' with your name.
+// TODO 3: Create a 'let' variable 'bankBalance' set to 10000.
+// TODO 4: Create a 'const' variable 'dataPlanCost' set to 3500.
+// TODO 5: Subtract 'dataPlanCost' from 'bankBalance' using the -= shorthand.
+// TODO 6: Using a TEMPLATE LITERAL (` `), log:
+// "Success! <userName> bought data for ₦<dataPlanCost>. New balance: ₦<bankBalance>"
+
+
+// EXERCISE 3: Free Delivery Check
+// TODO 7: Create a 'const' variable 'cartTotal' set to 18000.
+// TODO 8: Create a 'const' variable 'minForFreeDelivery' set to 15000.
+// TODO 9: Create a 'const' variable 'getsFreeDelivery' that checks if 'cartTotal' is greater than or equal to 'minForFreeDelivery'.
+// TODO 10: Log: "Qualifies for free delivery: <getsFreeDelivery>"
