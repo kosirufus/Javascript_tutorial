@@ -1,10 +1,11 @@
+
 //=================================================================
 // LESSON ONE: JAVASCRIPT VARIABLES
 //=================================================================
 
 // --- PART ONE: CREATING VARIABLES (const vs let) ---
 //'const' is a locked box (cannot be reassigned or changed)
-const studentName = "jotham"; //string
+const studentName = "Kosi"; //string
 const birthYear = 1990; //number
 
 //'let' is an open box (can be reassigned or changed)
@@ -50,36 +51,21 @@ console.log("Is Student: " + isStudent);
 // ==================================================================
 
 //EXERCISE 1: Fix the 3 bugs below (Uncomment the lines and fix the errors so that the code runs without errors)
-const firstname= "jotham";
-let homeTown = "Enugu";
+ const firstName = "kosi";
+ let homeTown = "Enugu";
  let highestScore = 100;
-  highestScore = 200;
+highestScore = 200;
 
- console.log(highestScore)
-
- const dropoffLocation = "Airport";
- const tripDistance = 12.5;
- const tripCost = 25.75;
- const isTripCompleted = false;
- const pickupLocation = "Enugu";
-
-// EXERCISE 2: Ride-Hailing Trip
-//TODO 1: Create a variable called 'pickupLocation' and assign it a string value of your choice (e.g., "Downtown").
-// TODO 2: Create a variable called 'dropoffLocation' and assign it a string value of your choice (e.g., "Airport").
+// EXERCISE 2: Ride-Hailing Trip const pickupLocation = "Downtown";
+const dropoffLocation = "Airport";
 // TODO 3: Create a variable called 'tripDistance' and assign it a number value of your choice (e.g., 12.5).
+const tripDistance = 56;
 // TODO 4: Create a variable called 'tripCost' and assign it a number value of your choice (e.g., 25.75).
+const tripCost = 25.75;
 // TODO 5: Create a variable called 'isTripCompleted' and assign it a boolean value of your choice (true or false).
-// TODO 6: Create a changeable variable called 'currentL const pickupLocation = "Downtown";
+const isTripCompleted = false;
+// TODO 6: Create a changeable variable called 'currentLocation' and assign it a string value of your choice (e.g., "Downtown").
 let currentLocation = "Downtown";
-
-
 // EXERCISE 3: Update the trip
 // TODO 1: Update the 'currentLocation' variable to a new string value of your choice (e.g., "Airport").
-
 currentLocation = "Airport";
-console.log("Pickup Location:", pickupLocation);
-console.log("Dropoff Location:", dropoffLocation);
-console.log("Trip Distance:", tripDistance);
-console.log("Trip Cost:", tripCost);
-console.log("Trip Completed:", isTripCompleted);
-console.log("Current Location:", currentLocation);
