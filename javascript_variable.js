@@ -55,22 +55,31 @@ console.log("Are they different?", 10 !== 5); // true
 
 // EXERCISE 1: Predict the Output (Write your guess in a comment before running!)
 // TODO 1: Uncomment the lines below and check if your whiteboard predictions were right.
-// console.log(15 % 4);
-// console.log(20 === "20");
-// console.log(100 <= 100);
+console.log(15 % 4);
+console.log(20 === "20");
+console.log(100 <= 100);
 
 
 // EXERCISE 2: Airtime & Data Purchase Calculator
 // TODO 2: Create a 'const' variable 'userName' with your name.
+const userName = "jotham";
 // TODO 3: Create a 'let' variable 'bankBalance' set to 10000.
+let bankBalance = 10000;
 // TODO 4: Create a 'const' variable 'dataPlanCost' set to 3500.
+const dataPlanCost = 3500;
 // TODO 5: Subtract 'dataPlanCost' from 'bankBalance' using the -= shorthand.
+bankBalance -= dataPlanCost;
 // TODO 6: Using a TEMPLATE LITERAL (` `), log:
 // "Success! <userName> bought data for ₦<dataPlanCost>. New balance: ₦<bankBalance>"
+console.log(`Success! ${userName} bought data for ₦${dataPlanCost}. New balance: ₦${bankBalance}`);
 
 
 // EXERCISE 3: Free Delivery Check
 // TODO 7: Create a 'const' variable 'cartTotal' set to 18000.
+const cartTotal = 18000;
 // TODO 8: Create a 'const' variable 'minForFreeDelivery' set to 15000.
+const minForFreeDelivery = 15000;
 // TODO 9: Create a 'const' variable 'getsFreeDelivery' that checks if 'cartTotal' is greater than or equal to 'minForFreeDelivery'.
+const getsFreeDelivery = cartTotal >= minForFreeDelivery;
 // TODO 10: Log: "Qualifies for free delivery: <getsFreeDelivery>"
+console.log(`Qualifies for free delivery: ${getsFreeDelivery}`);
